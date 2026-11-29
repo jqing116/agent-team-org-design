@@ -1,0 +1,56 @@
+arm          lead      n TEAM solve%          95% CI best-member%  gap pp no-answer% lead=member% final-div
+solo         none     60       38.3% [ 26.7, 51.7]        38.3%    +0.0       nan%         nan%      0.00
+indep        none     60       55.0% [ 43.3, 68.3]        60.0%    -5.0       nan%         nan%      0.23
+indep_obs    none     60       38.3% [ 26.7, 51.7]        41.7%    -3.3       nan%         nan%      0.05
+indep_msg    none     60       28.3% [ 16.7, 40.0]        48.3%   -20.0      60.0%         nan%      0.09
+indep_lat    none     60       33.3% [ 21.7, 45.0]        41.7%    -8.3      33.3%         nan%      0.01
+indep_msg_mem none     60       40.0% [ 28.3, 51.7]        46.7%    -6.7      46.7%         nan%      0.06
+indep_lat_mem none     60       30.0% [ 18.3, 41.7]        31.7%    -1.7      36.7%         nan%      0.03
+private      weak     60       41.7% [ 30.0, 53.3]        53.3%   -11.7       nan%        70.0%      0.22
+pooled       weak     60       51.7% [ 38.3, 63.3]        51.7%    +0.0       nan%        75.0%      0.21
+digest       weak     60       55.0% [ 41.7, 68.3]        58.3%    -3.3       nan%        71.7%      0.08
+private_lat  weak     60       35.0% [ 23.3, 46.7]        35.0%    +0.0       nan%        48.3%      0.02
+pooled_lat   weak     60       40.0% [ 28.3, 53.3]        40.0%    +0.0       nan%        58.3%      0.01
+digest_lat   weak     60       35.0% [ 23.3, 46.7]        35.0%    +0.0       nan%        53.3%      0.01
+private      strong   60       33.3% [ 21.7, 45.0]        53.3%   -20.0       nan%        50.0%      0.23
+pooled       strong   60       45.0% [ 31.7, 58.3]        55.0%   -10.0       nan%        63.3%      0.21
+digest       strong   60       31.7% [ 20.0, 43.3]        41.7%   -10.0       nan%        56.7%      0.09
+private_lat  strong   60       25.0% [ 15.0, 36.7]        23.3%    +1.7       nan%        38.3%      0.02
+pooled_lat   strong   60       33.3% [ 21.7, 45.0]        38.3%    -5.0       nan%        46.7%      0.01
+digest_lat   strong   60       33.3% [ 21.7, 45.0]        35.0%    -1.7       nan%        45.0%      0.01
+
+--- lead = weak: TEAM solve% ---
+lateral       private     pooled     digest
+off             41.7%      51.7%      55.0%
+on              35.0%      40.0%      35.0%
+
+--- lead = strong: TEAM solve% ---
+lateral       private     pooled     digest
+off             33.3%      45.0%      31.7%
+on              25.0%      33.3%      33.3%
+anchors (TEAM solve%): solo 38.3; indep 55.0; indep_obs 38.3; indep_msg 28.3; indep_lat 33.3; indep_msg_mem 40.0; indep_lat_mem 30.0
+indep_msg: runs where all four named the same member (emergent lead): 0 of 60; submitted one answer: 24 of 60
+indep_lat: runs where all four named the same member (emergent lead): 0 of 60; submitted one answer: 40 of 60
+indep_msg_mem: runs where all four named the same member (emergent lead): 0 of 60; submitted one answer: 32 of 60
+indep_lat_mem: runs where all four named the same member (emergent lead): 1 of 60; submitted one answer: 38 of 60
+
+mean diversity by round:
+solo         none    0.00 0.00 0.00 0.00 0.00 0.00
+indep        none    0.25 0.25 0.26 0.25 0.25 0.23
+indep_obs    none    0.27 0.10 0.05 0.04 0.04 0.05
+indep_msg    none    0.28 0.18 0.13 0.11 0.11 0.09
+indep_lat    none    0.26 0.14 0.06 0.03 0.02 0.01
+indep_msg_mem none    0.31 0.17 0.13 0.09 0.08 0.06
+indep_lat_mem none    0.26 0.11 0.05 0.04 0.03 0.03
+private      weak    0.26 0.29 0.27 0.24 0.23 0.22
+pooled       weak    0.26 0.25 0.27 0.24 0.22 0.21
+digest       weak    0.25 0.15 0.15 0.10 0.09 0.08
+private_lat  weak    0.25 0.07 0.05 0.02 0.03 0.02
+pooled_lat   weak    0.27 0.07 0.03 0.01 0.01 0.01
+digest_lat   weak    0.29 0.04 0.03 0.02 0.01 0.01
+private      strong  0.25 0.27 0.27 0.27 0.25 0.23
+pooled       strong  0.24 0.26 0.25 0.23 0.23 0.21
+digest       strong  0.27 0.19 0.16 0.12 0.12 0.09
+private_lat  strong  0.26 0.08 0.06 0.04 0.03 0.02
+pooled_lat   strong  0.26 0.08 0.04 0.02 0.01 0.01
+digest_lat   strong  0.25 0.05 0.03 0.02 0.02 0.01

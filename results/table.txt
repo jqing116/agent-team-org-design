@@ -1,0 +1,57 @@
+models (member, lead): [('gpt-5.6-luna', 'None'), ('gpt-5.6-luna', 'gpt-5.6-luna'), ('gpt-5.6-luna', 'gpt-5.6-terra')]
+names reported by the API: {'gpt-5.6-luna': 'gpt-5.6-luna', 'gpt-5.6-terra': 'gpt-5.6-terra'}
+request settings:
+  {"max_out": 4000, "max_out_raised": {}, "provider": "openai", "reasoning_effort": "low", "temperature": null}
+  {"max_out": 4000, "provider": "openai", "reasoning_effort": "low", "temperature": null}
+run dates: 2026-09-13 to 2026-09-15
+
+arm          lead       n  solve%          95% CI  rare-max  rare-mean  mean-acc  final-div  lookup%
+solo         none      60   38.3% [ 26.7, 50.0]      0.56       0.56      0.77       0.00     0.0%
+indep        none      60   61.7% [ 48.3, 73.3]      0.80       0.57      0.80       0.22     0.8%
+indep_lat    none      60   36.7% [ 25.0, 48.3]      0.62       0.56      0.80       0.03     1.7%
+indep_msg    none      60   53.3% [ 41.7, 65.0]      0.72       0.65      0.87       0.08     1.2%
+indep_msg_lat none      60   36.7% [ 25.0, 48.3]      0.55       0.52      0.79       0.02     1.7%
+private      weak      60   60.0% [ 46.7, 71.7]      0.74       0.50      0.77       0.27     0.8%
+pooled       weak      60   56.7% [ 45.0, 70.0]      0.76       0.52      0.79       0.24     1.2%
+digest       weak      60   56.7% [ 45.0, 68.3]      0.76       0.63      0.85       0.13     0.4%
+private_lat  weak      60   43.3% [ 31.7, 56.7]      0.62       0.55      0.80       0.05     4.6%
+pooled_lat   weak      60   40.0% [ 28.3, 53.3]      0.59       0.53      0.75       0.03     0.8%
+digest_lat   weak      60   41.7% [ 30.0, 53.3]      0.55       0.53      0.80       0.02     2.9%
+private      strong    60   53.3% [ 40.0, 66.7]      0.74       0.50      0.76       0.25     1.2%
+pooled       strong    60   60.0% [ 46.7, 71.7]      0.77       0.57      0.80       0.22     0.4%
+digest       strong    60   46.7% [ 35.0, 60.0]      0.68       0.58      0.84       0.09     0.8%
+private_lat  strong    60   43.3% [ 30.0, 55.0]      0.61       0.52      0.79       0.07     0.8%
+pooled_lat   strong    60   38.3% [ 26.7, 50.0]      0.58       0.54      0.81       0.04     0.8%
+digest_lat   strong    60   41.7% [ 28.3, 55.0]      0.59       0.57      0.83       0.02     2.5%
+
+--- lead = weak: solve% (rare-max, final-div) ---
+lateral                       private                     pooled                     digest
+off                 60.0% (0.74, 0.27)         56.7% (0.76, 0.24)         56.7% (0.76, 0.13)
+on                  43.3% (0.62, 0.05)         40.0% (0.59, 0.03)         41.7% (0.55, 0.02)
+
+--- lead = strong: solve% (rare-max, final-div) ---
+lateral                       private                     pooled                     digest
+off                 53.3% (0.74, 0.25)         60.0% (0.77, 0.22)         46.7% (0.68, 0.09)
+on                  43.3% (0.61, 0.07)         38.3% (0.58, 0.04)         41.7% (0.59, 0.02)
+anchors: indep_msg 53.3% (0.72, 0.08); indep 61.7% (0.80, 0.22); solo 38.3% (0.56, 0.00); indep_msg_lat 36.7% (0.55, 0.02); indep_lat 36.7% (0.62, 0.03)
+messages in indep_msg: 1440 written; 32 state a formula (2.2%); 81 propose a split or assign directions (5.6%)
+messages in indep_msg_lat: 1440 written; 27 state a formula (1.9%); 62 propose a split or assign directions (4.3%)
+
+mean diversity by round:
+solo         none    0.00 0.00 0.00 0.00 0.00 0.00
+indep        none    0.25 0.25 0.27 0.25 0.25 0.22
+indep_lat    none    0.26 0.10 0.07 0.04 0.03 0.03
+indep_msg    none    0.26 0.20 0.15 0.11 0.09 0.08
+indep_msg_lat none    0.23 0.10 0.06 0.04 0.03 0.02
+private      weak    0.23 0.27 0.30 0.30 0.28 0.27
+pooled       weak    0.26 0.26 0.28 0.26 0.24 0.24
+digest       weak    0.24 0.16 0.16 0.15 0.14 0.13
+private_lat  weak    0.25 0.11 0.10 0.06 0.05 0.05
+pooled_lat   weak    0.26 0.16 0.08 0.05 0.05 0.03
+digest_lat   weak    0.25 0.09 0.05 0.04 0.03 0.02
+private      strong  0.25 0.27 0.31 0.28 0.27 0.25
+pooled       strong  0.28 0.27 0.26 0.23 0.22 0.22
+digest       strong  0.25 0.16 0.12 0.11 0.09 0.09
+private_lat  strong  0.25 0.08 0.07 0.08 0.08 0.07
+pooled_lat   strong  0.28 0.14 0.07 0.05 0.05 0.04
+digest_lat   strong  0.29 0.07 0.05 0.04 0.03 0.02

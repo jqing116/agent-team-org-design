@@ -1,0 +1,8 @@
+strong members MINIMAL: gpt-5.6-sol, depth 2, indep_lat_mem, 20 runs
+arm          lead      n TEAM solve%          95% CI best-member%  gap pp no-answer% lead=member% final-div
+indep_lat_mem none     20       60.0% [ 40.0, 80.0]        60.0%    +0.0      10.0%         nan%      0.00
+anchors (TEAM solve%): indep_lat_mem 60.0
+indep_lat_mem: runs where all four named the same member (emergent lead): 0 of 20; submitted one answer: 18 of 20
+
+mean diversity by round:
+indep_lat_mem none    0.21 0.05 0.04 0.03 0.01 0.00

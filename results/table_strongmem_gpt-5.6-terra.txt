@@ -1,0 +1,11 @@
+strong members: gpt-5.6-terra, depth 2, team objective, full memory
+arm          lead      n TEAM solve%          95% CI best-member%  gap pp no-answer% lead=member% final-div
+indep_msg_mem none     60       46.7% [ 33.3, 58.3]        58.3%   -11.7      35.0%         nan%      0.07
+indep_lat_mem none     60       50.0% [ 38.3, 61.7]        53.3%    -3.3      23.3%         nan%      0.03
+anchors (TEAM solve%): indep_msg_mem 46.7; indep_lat_mem 50.0
+indep_msg_mem: runs where all four named the same member (emergent lead): 0 of 60; submitted one answer: 39 of 60
+indep_lat_mem: runs where all four named the same member (emergent lead): 0 of 60; submitted one answer: 46 of 60
+
+mean diversity by round:
+indep_msg_mem none    0.26 0.16 0.13 0.09 0.09 0.07
+indep_lat_mem none    0.25 0.10 0.07 0.04 0.04 0.03

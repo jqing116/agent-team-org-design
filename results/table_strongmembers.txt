@@ -1,0 +1,18 @@
+strong members: gpt-5.6-terra, depth 2
+models (member, lead): [('gpt-5.6-terra', 'None')]
+names reported by the API: {'gpt-5.6-terra': 'gpt-5.6-terra'}
+request settings:
+  {"max_out": 4000, "provider": "openai", "reasoning_effort": "low", "temperature": null}
+  {"max_out": 4000, "max_out_raised": {}, "provider": "openai", "reasoning_effort": "low", "temperature": null}
+run dates: 2026-09-14 to 2026-09-15
+
+arm          lead       n  solve%          95% CI  rare-max  rare-mean  mean-acc  final-div  lookup%
+solo         none      60   46.7% [ 35.0, 60.0]      0.62       0.62      0.81       0.00     0.0%
+indep        none      60   65.0% [ 53.3, 76.7]      0.86       0.64      0.81       0.19     0.0%
+indep_lat    none      60   55.0% [ 43.3, 68.3]      0.74       0.68      0.87       0.04     0.0%
+anchors: indep 65.0% (0.86, 0.19); solo 46.7% (0.62, 0.00); indep_lat 55.0% (0.74, 0.04)
+
+mean diversity by round:
+solo         none    0.00 0.00 0.00 0.00 0.00 0.00
+indep        none    0.27 0.22 0.20 0.18 0.17 0.19
+indep_lat    none    0.26 0.08 0.03 0.04 0.03 0.04
